@@ -1,5 +1,4 @@
 # **Actores relevantes**
-***
 ## **Actores Internos**
 >* Administrador
 >* Colaboradores
