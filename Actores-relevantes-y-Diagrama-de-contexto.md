@@ -1,9 +1,9 @@
-**Actores relevantes**
+# **Actores relevantes**
 ***
-**Actores Internos**
+## **Actores Internos**
 >* Administrador
 >* Colaboradores
 
-**Actores Externos**
+### **Actores Externos**
 > * Usuarios
 >* Vigilancia
