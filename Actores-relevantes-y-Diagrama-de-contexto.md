@@ -2,7 +2,7 @@
 **Actores Internos**
 >* Administrador
 >* Colaboradores
->*Bibliotecologa
+>* Bibliotecologa
 
 **Actores Externos**
 >* Usuarios
