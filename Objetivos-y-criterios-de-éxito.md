@@ -9,5 +9,5 @@
 ## Criterios de éxito
 - Inteligencia Artificial capaz de discernir entre información relevante, en base a los criterios de búsqueda, estado del mercado actual y relevancia a hechos actuales dentro de Chile.
 - Software intuitivo, para que haga el trabajo mas fácil a los empleados.
-- Eficiencia en el uso de recursos, para así minimizar los gastos.
+- Eficiencia en el uso de recursos.
 - Monitoreo y reportes de uso, para verificar que el sistema funcione y/o hacer medidas correctivas para mejorar/arreglar el software.
