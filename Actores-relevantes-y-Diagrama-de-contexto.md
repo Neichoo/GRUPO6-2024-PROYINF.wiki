@@ -1,7 +1,9 @@
 # **Actores relevantes**
 **Actores Internos**
 >* Administrador
->* Colaboradores
+>* Equipo U3I (informacion, informatica, inteligencia artificial)
+>* ejecutivos de innovación
+>* UDT (ven proyectos en cada region)
 >* Bibliotecologa
 
 **Actores Externos**
