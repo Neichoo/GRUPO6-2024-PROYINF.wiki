@@ -1,5 +1,5 @@
 ## Objetivos principales
-- Buscar información de interés agrario de diversas URL'S con Inteligencia Artificial, para crear boletines.
+- Buscar información de interés agrario de diversas fuentes con Inteligencia Artificial, para crear boletines.
 - Automatizar el proceso de creación de boletines.
 - Crear una pagina la cual se separa en:
     - Un modulo para que un trabajador pueda poner los parametros a buscar para crear el boletin.
