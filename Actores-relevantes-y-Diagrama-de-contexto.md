@@ -5,5 +5,5 @@
 
 **Actores Externos**
 >* Usuarios
->* Vigilancia
+>* Profesionales de los servicios del Minagri
 ## **Modelo de dominio**
