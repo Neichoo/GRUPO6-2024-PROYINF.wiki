@@ -10,4 +10,4 @@
 >* Usuarios
 >* Profesionales de los servicios del Minagri
 >* Requirimiento ministerial
-## **Modelo de dominio**
+## **Diagrama de contexto**
