@@ -4,5 +4,5 @@
 >* Colaboradores
 
 ### **Actores Externos**
-> * Usuarios
+>* Usuarios
 >* Vigilancia
