@@ -13,5 +13,8 @@
 - **Inteligencia Artificial** capaz de discernir entre información relevante, en base a los criterios de búsqueda, estado del mercado actual y relevancia a hechos actuales dentro de Chile.
 - **Reducción del tiempo** de creación de boletines en comparación con el sistema actual.
 - **Software intuitivo** que facilite el trabajo de los empleados y la navegación a través de los diversos boletines.
-- **Eficiencia en el uso de recursos** informáticos.
+- **Eficiencia en el uso de recursos** informáticos, esto incluye:
+  - Minimizar el tiempo de procesamiento y respuesta de la IA durante la búsqueda y creación de boletines.
+  - Optimizar el uso de CPU, memoria y almacenamiento para garantizar que el sistema funcione de manera rápida y estable, incluso bajo carga.
+  - Utilizar estrategias de **compresión de datos** y almacenamiento eficiente para manejar grandes volúmenes de información.
 - **Monitoreo y reportes de uso** para verificar el funcionamiento del sistema y permitir medidas correctivas o de mejora.
