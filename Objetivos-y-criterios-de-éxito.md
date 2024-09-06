@@ -17,4 +17,4 @@
   - Minimizar el tiempo de procesamiento y respuesta de la IA durante la búsqueda y creación de boletines.
   - Optimizar el uso de CPU, memoria y almacenamiento para garantizar que el sistema funcione de manera rápida y estable, incluso bajo carga.
   - Utilizar estrategias de **compresión de datos** y almacenamiento eficiente para manejar grandes volúmenes de información.
-- Inteligencia artificial mana informes de **Monitoreo y reportes de uso** hacia el equipo U3I, para verificar el funcionamiento del sistema y permitir medidas correctivas o de mejora.
+- Inteligencia artificial para informes de **Monitoreo y reportes de uso** hacia el equipo U3I, para verificar el funcionamiento del sistema y permitir medidas correctivas o de mejora.
