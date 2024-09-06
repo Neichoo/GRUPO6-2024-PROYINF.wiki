@@ -9,7 +9,7 @@
 
 # Criterios de Éxito
 - **Generación automatizada de boletines** que cumplan con los requisitos de calidad y relevancia para los usuarios del sector agrario.
-- **Desarrollo de una página web funcional**, dividida en módulos para empleados y para el público general, con una interfaz intuitiva y multiplataforma.
+- **Página web funcional**, dividida en módulos para empleados y para el público general, con una interfaz intuitiva y multiplataforma.
 - Inteligencia artificial capaz de **recuperar información** textual de diferente naturaleza: normativas y legislaciones, informes sectoriales y de mercado, patentes, eventos y seminarios, publicaciones científicas, noticias comerciales, blogs, fuentes sindicadas, estudios de vigilancia y prospectiva, entre otras.
 - **Administrar** de forma integrada a través de la Inteligencia artificial, distintas fuentes de información, proporcionadas por el equipo U3I, ordenarlas, clasificarlas y actualizarlas
 - **Inteligencia Artificial** capaz de discernir entre información relevante, en base a los criterios de búsqueda, estado del mercado actual y relevancia a hechos actuales dentro de Chile.
