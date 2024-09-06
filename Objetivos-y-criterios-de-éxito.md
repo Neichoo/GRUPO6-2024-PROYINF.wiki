@@ -3,7 +3,7 @@
 - **Inteligencia Artificial** sea capaz de buscar información de diversas fuentes aprobadas por la FIA, con el objetivo de crear boletines de interés agrario.
 - **Reducir el tiempo** de creación de los boletines.
 - **Automatizar el proceso** de creación de boletines.
-- **Modificar la página web** ya existente, para que se divida en:
+- **Crear una página web** con acceso multiplataforma que se divida en:
   - Un **módulo** para que un trabajador pueda definir los parámetros para que la IA inicie el proceso de búsqueda y creación del boletín.
   - Un **módulo** para que el público general pueda visualizar los boletines.
 
