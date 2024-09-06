@@ -9,7 +9,7 @@
 
 # Criterios de Éxito
 - Software capaz de **recuperar de información** textual de diferente naturaleza: normativas y legislaciones, informes sectoriales y de mercado, patentes, eventos y seminarios, publicaciones científicas, noticias comerciales, blogs, fuentes sindicadas, estudios de vigilancia y prospectiva, entre otras.
-- **Administrar** de forma integrada distintas fuentes de información (proporcionadas por el equipo U3I), ordenarlas, clasificarlas y actualizarlas
+- **Administrar** de forma integrada distintas fuentes de información, proporcionadas por el equipo U3I, ordenarlas, clasificarlas y actualizarlas
 - **Inteligencia Artificial** capaz de discernir entre información relevante, en base a los criterios de búsqueda, estado del mercado actual y relevancia a hechos actuales dentro de Chile.
 - **Reducción del tiempo** de creación de boletines en comparación con el sistema actual.
 - **Software intuitivo** que facilite el trabajo de los empleados y la navegación a través de los diversos boletines.
