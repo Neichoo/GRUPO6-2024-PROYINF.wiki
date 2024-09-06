@@ -1,6 +1,6 @@
 # Objetivos Principales
 - **Brindar información** seleccionada y analizada sobre temas específicos en materia de tecnología, patentes, proyectos, ciencia, mercado, tendencias u otras áreas de relevancia e interés para los lineamientos ministeriales y de FIA, prioridades territoriales y productivas, entre otras.
-- **Buscar información** de diversas fuentes aprobadas por la FIA con Inteligencia Artificial para crear boletines de interés agrario.
+- **Inteligencia Artificial** sea capaz de buscar información de diversas fuentes aprobadas por la FIA, con el objetivo de crear boletines de interés agrario.
 - **Reducir el tiempo** de creación de los boletines.
 - **Automatizar el proceso** de creación de boletines.
 - **Crear una página web** con acceso multiplataforma que se divida en:
