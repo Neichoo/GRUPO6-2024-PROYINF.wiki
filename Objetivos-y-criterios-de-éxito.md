@@ -6,7 +6,6 @@
 - **Crear una página web** con acceso multiplataforma que se divida en:
   - Un **módulo** para que un trabajador pueda definir los parámetros para que la IA inicie el proceso de búsqueda y creación del boletín.
   - Un **módulo** para que el público general pueda visualizar los boletines.
-- Generar estadísticas de uso del sistema por los usuarios.
 
 # Criterios de Éxito
 - Software capaz de **recuperar de información** textual de diferente naturaleza: normativas y legislaciones, informes sectoriales y de mercado, patentes, eventos y seminarios, publicaciones científicas, noticias comerciales, blogs, fuentes sindicadas, estudios de vigilancia y prospectiva, entre otras.
