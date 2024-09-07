@@ -1,2 +1,1 @@
-
-![ModeloDeDominio](https://github.com/user-attachments/assets/15d31ed9-0d38-416a-b8b6-73d08eaa45ba)
+![ModeloDeDominio](https://github.com/user-attachments/assets/f34d31c6-4ca6-48cd-bfed-8e08ae1d895f)
