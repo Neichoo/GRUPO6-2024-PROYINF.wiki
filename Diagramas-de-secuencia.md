@@ -3,8 +3,10 @@
 
 
 # Diagrama de secuencia de HU002
-![DiagramaSecuenciaHU002](https://github.com/user-attachments/assets/0ec9cfb4-40a7-4edf-ab17-2d27c5820de3)
+![DiagramaSecuenciaHU002](https://github.com/user-attachments/assets/ff82f6c7-3dc7-4853-a304-9231fe70ff84)
+
 
 
 # Diagrama de secuencia de HU003
-![DiagramaSecuenciaHU003](https://github.com/user-attachments/assets/664c2151-775c-4bda-b287-87ab5f50f9a1)
+![DiagramaSecuenciaHU003](https://github.com/user-attachments/assets/22839bbe-fad0-4361-bff5-8c15d1080e5c)
+
