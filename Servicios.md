@@ -16,4 +16,5 @@ Para este proyecto vamos a utilizar la API Google Analytics, la cual nos va a ay
 # Conclusión
 - Esto nos ayuda con la velocidad de las visualizaciones de las estadísticas
 - Facilitar el uso de las estadísticas.
+
 **En conclusión**, esta API ayudará al equipo U3I con las estadísticas de interacción, lo que es importante para establecer el foco de los boletines y como son presentados a los lectores. Además, también se proporcionarán datos duros acerca de qué tan atractiva es la página para el usuario promedio y cómo este interactúa con ella, permitiendo así mejorar la calidad de los servicios que ofrece VIGIFIA.
