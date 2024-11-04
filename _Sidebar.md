@@ -8,5 +8,6 @@
 **[Modelo de dominio](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Modelo-de-dominio)**
 
 **[Diagramas de secuencia](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Diagramas-de-secuencia)**
+
 **[Servicios](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Servicios)**
 
