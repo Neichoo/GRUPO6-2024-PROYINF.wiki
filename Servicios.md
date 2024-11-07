@@ -2,11 +2,11 @@ SERVICIOS
 
 API: Google Analytics Data API(GA4)
 
-0. *Resumen* 
+0. **Resumen** 
 ¿Qué es Google Analytics? “Google Analytics es una plataforma de análisis web que permite a los propietarios de sitios web y aplicaciones móviles recopilar, analizar e interpretar datos sobre el comportamiento de los usuarios que visitan sus sitios o interactúan con sus aplicaciones”. 
 En base a esto se configura lo que sería la API de datos de Google Analytics, que nos brinda acceso a los datos de informes del mismo Google y a distintos beneficios, entre los cuales se encuentran: La cantidad de usuarios activos por día, la cantidad de usuarios activos por zonas geográficas, automatización de la creación de informes e integración de datos con otras aplicaciones.  
 
-1. *Entradas y Salidas*
+1. **Entradas y Salidas**
 Entradas: 
 Solicitud de reporte (en formato JSON):
 * viewId: ID de vista de Google Analytics.
