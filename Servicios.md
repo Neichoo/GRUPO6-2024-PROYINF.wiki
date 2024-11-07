@@ -1,12 +1,12 @@
-SERVICIOS
+**SERVICIOS**
 
-API: Google Analytics Data API(GA4)
+**API: Google Analytics Data API(GA4)**
 
-0. **Resumen** 
+**0. Resumen** 
 ¿Qué es Google Analytics? “Google Analytics es una plataforma de análisis web que permite a los propietarios de sitios web y aplicaciones móviles recopilar, analizar e interpretar datos sobre el comportamiento de los usuarios que visitan sus sitios o interactúan con sus aplicaciones”. 
 En base a esto se configura lo que sería la API de datos de Google Analytics, que nos brinda acceso a los datos de informes del mismo Google y a distintos beneficios, entre los cuales se encuentran: La cantidad de usuarios activos por día, la cantidad de usuarios activos por zonas geográficas, automatización de la creación de informes e integración de datos con otras aplicaciones.  
 
-1. **Entradas y Salidas**
+**1. Entradas y Salidas**
 Entradas: 
 Solicitud de reporte (en formato JSON):
 * viewId: ID de vista de Google Analytics.
@@ -21,12 +21,12 @@ Salidas:
          * rows: Los datos devueltos en función de las dimensiones solicitadas.
          * totals: El total de las métricas consultadas.
 
-2. *URI (Uniform Resource Identifier)*
+**2. URI (Uniform Resource Identifier)**
 Un ejemplo de URI de la API seria el siguiente:
 [https://analyticsdata.googleapis.com/v1beta/properties/{propertyId}:runReport]
 donde {propertyId} es el ID unico de la propiedad de Google Analytics de la que se desea obtener datos. En nuestro caso, registrariamos nuestra pagina web en Google Analyticis, proporcionariamos un nombre de Stream y Google mismo nos brindaria una ID para la pagina en cuestion, solo haria falta activarla desde el mismo codigo de la web.
 
-3. *Verbos HTTP*
+**3. Verbos HTTP**
 
 * GET: Obtener Datos
 Descripción: _El verbo GET se utiliza para recuperar datos del servidor. En el caso de Google Analytics, se utiliza para consultar informes de datos, metadatos y detalles de las propiedades de la cuenta de Analytics_.
@@ -54,7 +54,7 @@ Eliminar filtros o configuraciones específicas de una cuenta o vista.
 | DELETE     | Eliminar recursos del servidor. | Eliminar vistas, propiedades o configuraciones de la cuenta. |
 | PATCH      | Actualizar parcialmente recursos, modificando solo ciertos campos. | Actualizar parcialmente configuraciones de la cuenta o propiedad. |
 
-4. *Codigos de Respuesta HTTP*
+**4. Codigos de Respuesta HTTP**
 
 2xx (Éxito):
 *200 OK: La solicitud fue exitosa.
