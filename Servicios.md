@@ -62,24 +62,24 @@ Eliminar filtros o configuraciones específicas de una cuenta o vista.
 **4. Codigos de Respuesta HTTP**
 
 **2xx (Éxito):**
-*200 OK: La solicitud fue exitosa.
-*201 Created: El recurso se creó exitosamente.
-*204 No Content: La solicitud fue exitosa, pero no hay contenido que devolver.
+* 200 OK: La solicitud fue exitosa.
+* 201 Created: El recurso se creó exitosamente.
+* 204 No Content: La solicitud fue exitosa, pero no hay contenido que devolver.
 
 **4xx (Errores del Cliente):**
 
-*400 Bad Request: Solicitud malformada o incorrecta.
-*401 Unauthorized: No se proporcionó un token de acceso o es incorrecto.
-*403 Forbidden: El acceso está prohibido para el usuario autenticado.
-*404 Not Found: El recurso solicitado no se encuentra.
-*405 Method Not Allowed: Método HTTP no permitido.
-*409 Conflict: Conflicto con el estado actual del recurso.
-*410 Gone: El recurso solicitado ya no está disponible.
+* 400 Bad Request: Solicitud malformada o incorrecta.
+* 401 Unauthorized: No se proporcionó un token de acceso o es incorrecto.
+* 403 Forbidden: El acceso está prohibido para el usuario autenticado.
+* 404 Not Found: El recurso solicitado no se encuentra.
+* 405 Method Not Allowed: Método HTTP no permitido.
+* 409 Conflict: Conflicto con el estado actual del recurso.
+* 410 Gone: El recurso solicitado ya no está disponible.
 
 **5xx (Errores del Servidor):**
 
-*500 Internal Server Error: Error interno en el servidor.
-*502 Bad Gateway: Respuesta inválida de un servidor backend.
-*503 Service Unavailable: El servidor no está disponible temporalmente.
-*504 Gateway Timeout: El servidor no respondió a tiempo.
+* 500 Internal Server Error: Error interno en el servidor.
+* 502 Bad Gateway: Respuesta inválida de un servidor backend.
+* 503 Service Unavailable: El servidor no está disponible temporalmente.
+* 504 Gateway Timeout: El servidor no respondió a tiempo.
 
