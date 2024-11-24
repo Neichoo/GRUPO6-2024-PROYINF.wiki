@@ -1,5 +1,8 @@
 **Matriz de Trazabilidad**
 
+En esta matriz se identificarán los aspectos que lograron ser trabajados y las principales funcionalidades asociadas con cada historia de usuario, además de los criterios de éxito bien definidos y los desafíos técnicos y de prueba que supone lograr cada HU.
+
+
 | **Historia de Usuario**                     | **Criterios de Aceptación**                                                    | **Tareas Técnicas**                                                                                              | **Caso de Prueba**                                                                                                           | **Estado**   |
 |---------------------------------------------|--------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|--------------|
 | **HU001: Acceso a Boletines Agrarios para Usuarios Lectores** | 1. Visualización y filtración de boletines ordenados cronológicamente.<br>2. Filtrar boletines según categorías mediante tags. | 1. Implementar base de datos para los boletines.<br>2. Implementar sección de búsqueda y filtrado.                         | 1. Los boletines son filtrados exitosamente por tags y fechas, independientemente o al mismo tiempo.<br>2. Descarga exitosa del boletín. | Aprobado     |
