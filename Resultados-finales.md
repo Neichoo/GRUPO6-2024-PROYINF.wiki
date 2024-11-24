@@ -8,3 +8,10 @@
 | **HU004: Visualización de estadísticas por boletín para el equipo U3I** | 1. Proporcionar resumen consolidado con indicadores relevantes (interacciones, total de vistas, etc.).<br>2. Filtrar estadísticas por fecha. | 1. Implementar API para estadísticas de interacción.<br>2. Crear interfaz de visualización de estadísticas para usuarios U3I. | 1. Resumen emitido con éxito y acorde con la página.<br>2. Interfaz funcional, registra, emite y permite filtrar estadísticas por fecha. | Pendiente    |
 | **HU005: Creación, aprobación y actualización de boletines para bibliotecólogos** | 1. Subir boletines aprobados.<br>2. Crear nuevos boletines con una interfaz dedicada.                                  | 1. Implementar sección para actualizar boletines.<br>2. Desarrollar interfaz de creación de boletines.                      | 1. Boletines se suben correctamente y están disponibles para usuarios lectores.<br>2. Creación de nuevos boletines funcional desde la página. | Pendiente    |
 | **HU006: Sección de comentarios por boletín para usuarios lectores** | 1. Permitir comentarios anónimos en cada boletín.<br>2. Visualizar los comentarios publicados en una sección.         | 1. Añadir clase para comentarios en la base de datos, relacionados a cada boletín.<br>2. Crear interfaz para subir y ver comentarios. | 1. Los comentarios se suben correctamente y están relacionados con cada boletín.<br>2. Los comentarios son visibles por boletín sin errores. | Pendiente    |
+
+_¿Fue un éxito el proyecto?_  
+
+Como equipo logramos desarrollar con éxito todos los aspectos que nos planteamos, que era, como mínimo, realizar una historia de usuario por hito. **Todos los criterios de éxito fueron cumplidos**, y la calidad de cada uno de ellos fue bien testeada, lo que nos permitió avanzar sin problemas en cada iteración.  
+
+Los principales puntos que influyeron en el resultado fueron el trabajo coordinado entre **todo** el equipo para alcanzar la meta en cada iteración, además de la buena comunicación y la toma de responsabilidades por parte de cada uno de nosotros.
+
