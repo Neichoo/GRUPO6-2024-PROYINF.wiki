@@ -11,3 +11,4 @@
 
 **[Servicios](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Servicios)**
 
+**[Resultados finales](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Resultados-finales)**
