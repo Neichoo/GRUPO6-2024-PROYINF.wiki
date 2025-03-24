@@ -2,8 +2,8 @@
 |---------------------------------------------|-----|--------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|--------------|--------------|
 | **Poca organizacion** | -- |        --                 | -- | --|---|
 | **Desconocimiento en los requisitos por el cliente** |  --|    --  | --| -- |---|
-| **Retraso en la entrega de los hitos** | -- | Alto  | Bajo | --  | Activo y mitigado |
-| **Perdida de documentos del proyecto** | -- | Alto  | Bajo | -- |Activo y mitigado|
+| **Retraso en la entrega de los hitos** | -- | Alto  | Bajo | --  | Activo y mitigado | Bajo |
+| **Perdida de documentos del proyecto** | -- | Alto  | Bajo | -- |Activo y mitigado| Bajo |
 
 _¿Fue un éxito el proyecto?_  
 
