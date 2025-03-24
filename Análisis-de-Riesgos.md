@@ -3,7 +3,7 @@
 | **Poca organizacion** | El no tener un esquema claro a seguir nos podría llevar a tener problemas con el desarrollo. Por ejemplo, un mal uso del tiempo, descoordinación, etc. | Alto | Alta | Aunque no decidimos una metodología clara, naturalmente nos dividimos en grupos de 2, los cuales unos trabajaban en código y los otros estaban enfocados en la documentación, con lo cual no tuvimos problemas en este punto. |Activo y mitigado| Alta |
 | **Desconocimiento en los requisitos por el cliente** | En la primera reunión con el cliente, no nos quedo claro (y a muchos grupos) que era lo que se quería realmente, la inclusión de inteligencia artificial nos dejo a muchos confundidos y en general no entendimos lo que quería comunicar el cliente. | Alto | Bajo | A lo largo del semestre, se pudieron hacer preguntas al cliente, para tener mas claro sobre como era el proceso de creación de boletines. También tuvimos que asumir algunas cosas y el uso de tecnologías lo adecuamos a lo que ya sabemos. | Activo y mitigado | Media |
 | **Retraso en la entrega de los hitos** | -- | Alto  | Bajo | --  | Activo y mitigado | Bajo |
-| **Perdida de documentos del proyecto** | -- | Alto  | Bajo | -- |Activo y mitigado| Bajo |
+| **Perdida de documentos del proyecto** | -- | Alto  | Bajo | -- |No activo | Bajo |
 
 _¿Fue un éxito el proyecto?_  
 
