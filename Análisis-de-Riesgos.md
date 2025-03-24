@@ -1,6 +1,6 @@
 | **Riesgo Identificado**    | **Descripción y Objetivo Afectado**         |**Impacto**| **Probabilidad de Ocurrencia**             | **Medidas de Mitigación**                                                                                                           | **Estado del Riesgo**   | **Exposición**   |
 |---------------------------------------------|-----|--------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|--------------|--------------|
-| **Poca organizacion** | -- |        --                 | -- | --|---|
+| **Poca organizacion** | El no tener un esquema claro a seguir nos podría llevar a tener problemas con el desarrollo. Por ejemplo, un mal uso del tiempo, descoordinación, etc. | Alto | Alta | Aunque no decidimos una metodología clara, naturalmente nos dividimos en grupos de 2, los cuales unos trabajaban en código y los otros estaban enfocados en la documentación, con lo cual no tuvimos problemas en este punto. |Activo y mitigado| Alta |
 | **Desconocimiento en los requisitos por el cliente** |  --|    --  | --| -- |---|
 | **Retraso en la entrega de los hitos** | -- | Alto  | Bajo | --  | Activo y mitigado | Bajo |
 | **Perdida de documentos del proyecto** | -- | Alto  | Bajo | -- |Activo y mitigado| Bajo |
