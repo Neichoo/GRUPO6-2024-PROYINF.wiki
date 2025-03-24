@@ -14,3 +14,4 @@
 **[Resultados finales](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Resultados-finales)**
 
 # Hitos 2025-1
+**[Autoevaluación del proyecto basada en SEMAT](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto-basada-en-SEMAT)**
