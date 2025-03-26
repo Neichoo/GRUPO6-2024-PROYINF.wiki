@@ -34,3 +34,11 @@ El estado actual es "Performing", debido a que la misión/objetivo aún no está
 
 ![Requirements](https://github.com/user-attachments/assets/d4fa1e97-a43c-4aa1-b0dc-99945e569f05)
 El estado actual es "Bounded", ya que no tenemos una de las características escenciales implementadas, la cual es poder generar boletines dentro de la página web.
+
+**Alfas Prioritarios**
+**Requirement**: El Alpha de los requerimientos es uno de los mas importantes ya que es una parte central de nuestro proyecto. El principal problema es que no tenemos una de las características esenciales implementadas, la cual es poder generar boletines dentro de la página web, por lo que debemos desarrollarla con mayor prioridad.  
+_Medida concreta y operacional:_
+Directamente comenzar a desarrollar esta característica, ya que nos ayuda a concretar el objetivo de este proyecto. Entendiendo que es complementario a lo mencionado en Work, ya que si mejoramos este aspecto del trabajo entonces tendremos una idea clara acerca de los “key usage scenarios”, las prioridades y el impacto que esto tendría en el producto, además esto ayudaría a centrar al equipo en tareas específicas, lo que nos haría avanzar de estado. 
+**Work**: El Alpha del trabajo es sumamente importante, ya que describe la forma en que nos organizamos en el desarrollo. Un inconveniente fue que no priorizamos bien las tareas, por lo que el desarrollo de los más importante del proyecto se vio afectado, como se demuestra en los requerimientos. 
+_Medida concreta y operacional:_ Podemos revisar las tareas pendientes y asignarles una prioridad, según qué es lo más importante para el cliente. Además, concretar un plan claro de acción una vez determinadas. 
+
