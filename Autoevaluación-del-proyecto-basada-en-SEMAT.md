@@ -32,8 +32,8 @@ El estado actual es "Performing", debido a que la misión/objetivo aún no está
 
 - Requirements:
 
-![Requirements](https://github.com/user-attachments/assets/d4fa1e97-a43c-4aa1-b0dc-99945e569f05)
-El estado actual es "Bounded", ya que no tenemos una de las características escenciales implementadas, la cual es poder generar boletines dentro de la página web.
+![Requirements](https://github.com/user-attachments/assets/95ee0c93-5213-4f60-9fc6-8ae5299bbd4b)
+El estado actual es "Bounded", ya que no tenemos una de las características escenciales implementadas, la cual es poder generar boletines dentro de la página web, tampoco los casos de uso, las prioridades claras, ya que de otra manera, tendríamos la característica escencial implementada.
 
 **Alfas Prioritarios y Medidas Concretas**
 
