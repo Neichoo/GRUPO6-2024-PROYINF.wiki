@@ -45,5 +45,7 @@ Directamente comenzar a desarrollar esta característica, ya que nos ayuda a con
  
 **Work**: El Alpha del trabajo es sumamente importante, ya que describe la forma en que nos organizamos en el desarrollo. Un inconveniente fue que no priorizamos bien las tareas, por lo que el desarrollo de los más importante del proyecto se vio afectado, como se demuestra en los requerimientos. 
 
-_Medida concreta y operacional:_ Podemos revisar las tareas pendientes y asignarles una prioridad, según qué es lo más importante para el cliente. Además, concretar un plan claro de acción una vez determinadas. 
+_Medida concreta y operacional:_ 
+
+Podemos revisar las tareas pendientes y asignarles una prioridad, según qué es lo más importante para el cliente. Además, concretar un plan claro de acción una vez determinadas. 
 
