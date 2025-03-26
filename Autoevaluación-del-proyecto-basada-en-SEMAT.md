@@ -3,17 +3,17 @@
 - Stakeholders:
 
 ![Stakeholders](https://github.com/user-attachments/assets/88dff9dc-0ada-4958-837f-1888c653de62)
-El estado actual es "Represented", ya que no hemos podido establecer una comunicación active con los representantes.
+El estado actual es "Represented", ya que no hemos podido establecer una comunicación activa con los representantes, por lo que no hemos podido cumplir con ninguna de esas 3 metas.
 
 - Opportunity:
 
 ![Opportunity](https://github.com/user-attachments/assets/da774dfb-c64a-4491-a477-28b3e3c4cb28)
-El estado actual es "Viable", ya que no tenemos feedback del stakeholder.
+El estado actual es "Viable", ya que no tenemos feedback del stakeholder y tampoco hemos analizado con certeza que sea una solución verdaderamente buena.
 
 - Software System:
 
 ![SoftwareSystem](https://github.com/user-attachments/assets/647af37e-dbc3-4bcd-bada-f9d8f482c4b5)
-El estado actual es "Usable", ya que no tenemos la documentación del usuario y no tenemos aprobación de los stakeholders.
+El estado actual es "Usable", ya que no tenemos la documentación del usuario, no tenemos soporte implementado, ni aprobación de los stakeholders.
 
 - Work:
 
