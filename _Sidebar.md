@@ -1,5 +1,6 @@
-# Hitos 2024-2
 **[Home](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki)**
+
+# Hitos 2024-2
 
 **[Objetivos y criterios de exito](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)**
 
