@@ -2,9 +2,7 @@ Se usó la página web [Play Planning Poker](https://play.planningpoker.com/) y 
 
 Se hace uso de la escala fibonacci y se obtienen los resultados a continuación:
 
-
-
-
+![imagen](https://github.com/user-attachments/assets/ec67af3d-05f7-46be-a5d9-50a609603660)
 
 
 
