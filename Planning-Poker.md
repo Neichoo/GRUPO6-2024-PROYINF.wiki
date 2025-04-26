@@ -23,15 +23,21 @@ Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
 
 **HU009:** Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión:
 Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
 **Votos:** Tomás Cano: 8, Miguel Huerta: 3, Ignacio Gómez: 3, Benjamín Acosta: 8.
+
 **Consenso: 8**, porque hay que añadir una bandeja de notificaciones y un modelo nuevo a la base de datos para los suscriptores, relacionando a un usuario con sus temas de interés. Además, hay que incorporar un menú de suscripción para los temas.
 
 **HU010:** Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión:
 Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
 **Votos:** Tomás Cano: 3, Miguel Huerta: 5, Ignacio Gómez: 3, Benjamín Acosta: 5.
+
 **Consenso: 5**, porque encontramos que su dificultad es intermedia, ya que probablemente debamos incorporar una API que transforme los boletines a los formatos que necesitamos, pero no sabemos si la conversión sera sencilla o no.
 
 **HU011:** Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión:
 Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
+
 **Votos:** Tomás Cano: 8, Miguel Huerta: 3, Ignacio Gómez: 5, Benjamín Acosta: 3.
+
 **Consenso: 5**, Depende bastante de lo que realmente quiere el usuario, si el tiene un formato definido para los archivos CSV y JSON, esto no es tan complejo, pero si no lo tiene definido, nosotros tenemos que aterrizar la idea y se vuelve más complejo.
