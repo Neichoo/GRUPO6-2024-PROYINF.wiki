@@ -16,7 +16,7 @@ Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
 **Votos:** Tomás Cano: 5, Miguel Huerta: 5, Ignacio Gómez: 5, Benjamín Acosta: 1.
 **Consenso: 5**, fue difícil modificar los usuarios de Django para realizar los Login y registrar la información, ahora necesitamos repetir la tarea, con un factor adicional, que es almacenar los correos. También, debemos incorporar alguna función para notificar a los usuarios tras el registro exitoso de su perfil, esto requerirá probablemente del manejo de alguna API, para que sea más sencilla su implementación.
 
-**HU008:**Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión:
+**HU008:** Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión:
 Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
 **Votos:** Tomás Cano: 21, Miguel Huerta: 21, Ignacio Gómez: 13, Benjamín Acosta: 21.
 **Consenso:** 21. Es la HU mas difícil de implementar, ya que incorporar una plantilla editable implica bastante tiempo, al ser un problema aun no abordado, que puede llegar a necesitar bastante tiempo y dedicación. Coordinar distintas API de edición, guardar el progreso del desarrollo de cada boletín en creación, ver la compatibilidad con lo ya descrito y construido en las otras HU, etc.
