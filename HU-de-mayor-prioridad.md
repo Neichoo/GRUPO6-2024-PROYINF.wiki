@@ -1,0 +1,1 @@
+Para esta entrega, considerando las 5 historias de usuario añadidas, se decide priorizar la [HU007](https://github.com/Neichoo/GRUPO6-2024-PROYINF/issues/7), la justificación de la priorización de esta HU, se puede encontrar en los comentarios de esta misma, junto con su descomposición en tareas.
