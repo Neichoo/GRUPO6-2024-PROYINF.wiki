@@ -5,7 +5,9 @@
 - **Crear una página web** con acceso multiplataforma que se divida en:
   - Un **módulo** para que un trabajador pueda iniciar el proceso de búsqueda en las fuentes y hacer la creación del boletín.
   - Un **módulo** para que el público general pueda visualizar los boletines.
-
+- **Usabilidad y accesibilidad** de la pagina, para ampliar el margen del publico que sera usuario lector, ya que es importante llegar a mas audiencia. 
+- **Seguridad y mantenimiento** de la pagina, para disminuir el riesgo de amenazas externas que puedan afectar a nuestro proyecto.
+- **Lograr difundir** el proyecto, para que su alcance e impacto sea mayor en la comunidad agrónoma.  
 # Criterios de Éxito
 - **Generación automatizada de boletines** que cumplan con los requisitos de calidad y relevancia para los usuarios del sector agrario.
 - **Página web funcional**, dividida en módulos para empleados y para el público general, con una interfaz intuitiva y multiplataforma.
