@@ -10,6 +10,7 @@ Se hace uso de la escala fibonacci y se obtienen los resultados a continuación:
 
 
 **Resumen:**
+
 **HU007:** Luego de aplicar la estimación de esfuerzo mediante Planning Poker, llegamos a la siguiente conclusión:
 Utilizando una escala de Story Points tipo Fibonacci desde 0 hasta 55 y 89.
 **Votos:** Tomás Cano: 5, Miguel Huerta: 5, Ignacio Gómez: 5, Benjamín Acosta: 1.
