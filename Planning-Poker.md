@@ -1,11 +1,10 @@
 Se usó la página web [Play Planning Poker](https://play.planningpoker.com/) y se utilizó como base las siguientes [instrucciones](https://asana.com/es/resources/story-points)
 
-Se hace uso de la escala fibonacci y se obtienen los resultados a continuación:
-
 ![imagen](https://github.com/user-attachments/assets/ec67af3d-05f7-46be-a5d9-50a609603660)
 
+Se hace uso de la escala fibonacci y se obtienen los resultados a continuación:
 
-
+![imagen](https://github.com/user-attachments/assets/55d1b285-88d8-4396-81cf-862d54bb2acb)
 
 
 
