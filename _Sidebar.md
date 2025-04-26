@@ -18,3 +18,5 @@
 **[Autoevaluación del proyecto basada en SEMAT](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Autoevaluaci%C3%B3n-del-proyecto-basada-en-SEMAT)**
 
 **[Análisis de Riesgos](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/An%C3%A1lisis-de-Riesgos)**
+
+**[Proceso descrito por el cliente](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Proceso-descrito-por-el-cliente)**
