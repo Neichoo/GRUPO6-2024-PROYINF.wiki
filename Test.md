@@ -2,13 +2,13 @@
 
 ## basado en la HU 7
 
-|                          | input | output| contexto |
+| Caso de prueba | input | output| contexto |
 |--------------------|-----|----------------|---------------------------------|
-|Creación de usuarios con el mismo correo para 2 usuarios distintos | Usuario 1= existinguser, test@example.com, test123. Usuario 2= existinguser, test2@example.com, test456.| true | Se crean 2 usuarios con el mismo nombre y contraseña pero utilizando diferente correo para ver si el sistema acepta o rechaza. El sistema mostró que no permite la creación de 2 usuarios con el mismo nombre|
+| Creación de usuarios con el mismo nombre y distinto correo | Usuario 1= existinguser, test@example.com, test123. Usuario 2= existinguser, test2@example.com, test456.| true | Se crean 2 usuarios con el mismo nombre y contraseña pero utilizando diferente correo para ver si el sistema acepta o rechaza. El sistema mostró que no permite la creación de 2 usuarios con el mismo nombre|
 |Creación de usuarios con distinto nombre y mismo correo | Usuario 1= usuario1, test4@example.com, password123. Usuario 2= usuario2, test4@example.com, password456.| true | Se crean 2 usuarios con diferente nombre y contraseña, pero utilizando el mismo correo para ver si el sistema acepta o rechaza. El sistema mostró que si lo permite, debido a que encontró 2 usuarios con el mismo Email|
 
 ## basado en la HU 9
-|                          | input | output| contexto |
+| Caso de prueba | input | output| contexto |
 |--------------------|-----|----------------|---------------------------------|
 |Suscripción a temas de los boletines| Usuario= lector1, P@ssw0rd123. Equipo_U3I= u3i_user, u3i_pass, crea tag = Tecnología| true | Se crea un empleado del Equipo U3I el cual ingresa un Tag a la pagina. Allí se suscribe y pregunta si el usuario se pudo suscribir correctamente al Tag o no. El test dio que si se pudo (true)|
 |De-suscribirse a temas de los boletines  | Usuario= lector1, P@ssw0rd123. Equipo_U3I= u3i_user, u3i_pass, crea tag = Tecnología| False | Se crea un empleado del Equipo U3I, quien ingresa un Tag a la pagina. Allí el usuario ya creado y suscrito, es des-inscrito del Tag y pregunta si el usuario sigue suscrito al Tag o no. El test dio que no existe esa Tag (False)|
