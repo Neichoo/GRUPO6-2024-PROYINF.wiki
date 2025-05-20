@@ -24,3 +24,5 @@
 **[Planning Poker](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Planning-Poker)**
 
 **[HU de mayor prioridad](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/HU-de-mayor-prioridad)**
+
+https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Test
