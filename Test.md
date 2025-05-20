@@ -5,7 +5,7 @@
 |                          | input | output| contexto |
 |--------------------|-----|----------------|---------------------------------|
 |Creación de usuarios con el mismo correo para 2 usuarios distintos | Usuario 1= existinguser, test@example.com, test123. Usuario 2= existinguser, test2@example.com, test456.| true | Se crean 2 usuarios con el mismo nombre y contraseña pero utilizando diferente correo para ver si el sistema acepta o rechaza. El sistema mostró que no permite la creación de 2 usuarios con el mismo nombre|
-|Creación de usuarios con distinto mismo correo para 2 usuarios igual nombre | Usuario 1= usuario1, test4@example.com, password123. Usuario 2= usuario2, test4@example.com, password456.| true | Se crean 2 usuarios con diferente nombre y contraseña, pero utilizando el mismo correo para ver si el sistema acepta o rechaza. El sistema mostró que si lo permite, debido a que encontró 2 usuarios con el mismo Email|
+|Creación de usuarios con distinto usuario y mismo correo para 2 usuarios igual nombre | Usuario 1= usuario1, test4@example.com, password123. Usuario 2= usuario2, test4@example.com, password456.| true | Se crean 2 usuarios con diferente nombre y contraseña, pero utilizando el mismo correo para ver si el sistema acepta o rechaza. El sistema mostró que si lo permite, debido a que encontró 2 usuarios con el mismo Email|
 
 ## basado en la HU 9
 |                          | input | output| contexto |
