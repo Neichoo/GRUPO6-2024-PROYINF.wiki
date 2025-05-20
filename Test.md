@@ -1,4 +1,4 @@
-# Casos de prueba en base a la HU 7 y 
+# Casos de prueba en base a la HU 7 y HU 9
 
 ## basado en la HU 7
 * Creación de usuarios con el mismo correo para 2 usuarios distintos (si se permite)
