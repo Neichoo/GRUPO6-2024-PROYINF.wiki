@@ -11,7 +11,7 @@
 |                          | input | output| contexto |
 |--------------------|-----|----------------|---------------------------------|
 |Suscripción a temas de los boletines| Usuario= lector1, P@ssw0rd123. Equipo_U3I= u3i_user, u3i_pass, crea tag = Tecnología| true | Se crea un empleado del Equipo U3I el cual ingresa un tag a la pagina, donde el usuario creado se suscribe y pregunta si el usuario se pudo suscribir correctamente a la tag o no y el test dio que si se pudo (true)|
-|De suscribirse a temas de los boletines  | Usuario= lector1, P@ssw0rd123. Equipo_U3I= u3i_user, u3i_pass, crea tag = Tecnología| False | Se crea un empleado del Equipo U3I el cual ingresa un tag a la pagina, donde el usuario ya creado y suscrito lo des inscribimos de la tag y pregunta si el usuario sigue suscrito a la tag o no y el test dio que no existe esa tag (False)|
+|Desuscribirse a temas de los boletines  | Usuario= lector1, P@ssw0rd123. Equipo_U3I= u3i_user, u3i_pass, crea tag = Tecnología| False | Se crea un empleado del Equipo U3I el cual ingresa un tag a la pagina, donde el usuario ya creado y suscrito lo des inscribimos de la tag y pregunta si el usuario sigue suscrito a la tag o no y el test dio que no existe esa tag (False)|
 
 ## Resultado
 ![image](https://github.com/user-attachments/assets/85d2defe-aaa0-42fc-a1f5-13e787885f97)
