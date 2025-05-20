@@ -8,4 +8,5 @@
 * Creación de usuario con campos vacíos (si se permite crear un usuario sin colocar su correo)
 
 ## Resultado
-![Resultado](https://cdn.discordapp.com/attachments/1278856158387503124/1374178446560985160/image.png?ex=682dc3a8&is=682c7228&hm=5dcdd31990bf9f2f335aecf667db2c9b4d4f77de786eb4d2bf9705951f4a7bdd&)
+![image](https://github.com/user-attachments/assets/b64c61a1-545e-42b9-8f5d-18ef725e3b84)
+
