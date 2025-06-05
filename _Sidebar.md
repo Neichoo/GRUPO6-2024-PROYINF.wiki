@@ -26,3 +26,5 @@
 **[HU de mayor prioridad](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/HU-de-mayor-prioridad)**
 
 **[Tests](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Test)**
+
+**[Iteración HU's](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Iteraci%C3%B3n-HU's)**
