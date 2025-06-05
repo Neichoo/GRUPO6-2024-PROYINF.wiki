@@ -32,19 +32,17 @@ algo
 
 ---
 ## Tercer concern: Distribución multiplataforma
-
-algo
-
+**Explicación e impacto:
+ Se trata de garantizar la interoperabilidad entre distintos formatos (PDF, HTML, Json) y mantener la coherencia visual del contenido en todas las plataformas.
 ### Decisiones de arquitectura
-algo
-
+ Se ha optado por un enfoque de servicios independientes para cada formato, tal como se sugiere en la presentación (PPT).
 ### Análisis ATAM
 **Fortalezas:**
-
+ La modularidad facilita la incorporación de nuevos formatos en el futuro (por ejemplo, RSS).
 **Debilidades / Riesgos:**
-
+Existe el riesgo de duplicar código si cada servicio implementa lógicas similares (como la generación de gráficos). También podría haber inconsistencias visuales si no se utiliza un sistema de plantillas unificado.
 **Trade-offs:**
-
+Aquí el reto es equilibrar la flexibilidad con la complejidad de mantenimiento. Los servicios independientes permiten mayor libertad, pero podrían volver el sistema más difícil de mantener.
 ### Mejoras Propuestas
-
+Se recomienda implementar un motor de plantillas unificado (por ejemplo, Jinja2 para HTML/PDF) y considerar una arquitectura orientada a eventos (como Kafka) para gestionar notificaciones en redes sociales y correo electrónico.
 ---
