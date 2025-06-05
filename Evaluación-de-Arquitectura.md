@@ -32,7 +32,7 @@ algo
 
 ---
 ## Tercer concern: Distribución multiplataforma
-**Explicación e impacto:
+**Explicación e impacto:**
  Se trata de garantizar la interoperabilidad entre distintos formatos (PDF, HTML, Json) y mantener la coherencia visual del contenido en todas las plataformas.
 ### Decisiones de arquitectura
  Se ha optado por un enfoque de servicios independientes para cada formato, tal como se sugiere en la presentación (PPT).
