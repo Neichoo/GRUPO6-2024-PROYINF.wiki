@@ -6,13 +6,13 @@ Para gestionar esto, se ha decidido implementar una autenticación basada en rol
 ### Análisis ATAM
 
 **Fortalezas:**
-
+Estas decisiones cumplen con los requisitos básicos de seguridad mencionados por el cliente y ayudan a limitar el acceso únicamente a los usuarios que lo necesitan.
 **Debilidades / Riesgos:**
-
+Aún falta incorporar cifrado de datos en tránsito (por ejemplo, HTTPS) y no se han contemplado mecanismos de auditoría para registrar accesos.
 **Trade-offs:**
-
+Se debe considerar el equilibrio entre seguridad y usabilidad, por ejemplo, la implementación de una autenticación robusta como la verificación en dos pasos (2FA) puede dificultar el acceso para usuarios rurales o con baja alfabetización digital.
 ### Mejoras Propuestas
-
+Se recomienda implementar HTTPS y logging de auditoría para rastrear accesos, además de usar 2FA, para tener bien resguardada la cuenta, al menos para los empleados.
 ---
 ## Segundo Concern: Mantenibilidad del sistema
 
