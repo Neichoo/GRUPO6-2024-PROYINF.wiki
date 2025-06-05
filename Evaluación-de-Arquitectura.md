@@ -12,24 +12,24 @@ Aún falta incorporar cifrado de datos en tránsito (por ejemplo, HTTPS) y no se
 **Trade-offs:**
 Se debe considerar el equilibrio entre seguridad y usabilidad, por ejemplo, la implementación de una autenticación robusta como la verificación en dos pasos (2FA) puede dificultar el acceso para usuarios rurales o con baja alfabetización digital.
 ### Mejoras Propuestas
-Se recomienda implementar HTTPS y logging de auditoría para rastrear accesos, además de usar 2FA, para tener bien resguardada la cuenta, al menos para los empleados.
+Se recomienda implementar HTTPS y loging de auditoría para rastrear accesos, además de usar 2FA, para tener bien resguardada la cuenta, al menos para los empleados.
 ---
 ## Segundo Concern: Mantenibilidad del sistema
-
-algo
-
+Este aspecto está enfocado en facilitar la realización de modificaciones de forma frecuente y en mantener la disponibilidad del sistema, especialmente ante posibles fallos o pérdidas de datos.
+ 
 ### Decisiones de arquitectura
-algo
+Implementar un sistema de copias de seguridad automáticas y se utilizar repositorios temporales para datos no estructurados (Como lo menciona el cliente).
 
 ### Análisis ATAM
-**Fortalezas:**
 
-**Debilidades / Riesgos:**
+**Fortalezas:** Las copias de seguridad automáticas ayudan a reducir el riesgo de pérdida de información.
 
-**Trade-offs:**
+**Debilidades / Riesgos:** No se especifica con qué frecuencia se sincronizan los datos con fuentes externas (como datos meteorológicos). También podría acumularse deuda técnica si los datos temporales no se migran a una base de datos estructurada, es decir, que se intercambia la facilidad de la solución por plantear una a largo plazo, que aporte a la escalabilidad del proyecto.
+
+**Trade-offs:** Aquí también se presenta un equilibrio: sincronizar datos en tiempo real garantiza consistencia, pero puede afectar el rendimiento. 
 
 ### Mejoras Propuestas
-
+Definir un cronograma de sincronización (por ejemplo, mensual para datos históricos y diario para alertas climáticas) y migrar a una base de datos estructurada (como PostgreSQL) para facilitar el mantenimiento a largo plazo.
 ---
 ## Tercer concern: Distribución multiplataforma
 **Explicación e impacto:**
