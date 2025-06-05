@@ -16,5 +16,5 @@ Welcome to the GRUPO22-2025-PROYINF wiki!
 - **[Planning Poker](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Planning-Poker)**
 - **[HU de mayor prioridad](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/HU-de-mayor-prioridad)**
 - **[Tests](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Test)**
-- **[Evaluación de Arquitectura]https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura**
+- **[Evaluación de Arquitectura](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)**
 - **[Iteración HU's](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Iteraci%C3%B3n-HU's)**
