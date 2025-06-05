@@ -27,4 +27,6 @@
 
 **[Tests](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Test)**
 
+**[Evaluación de Arquitectura]https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura**
+
 **[Iteración HU's](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Iteraci%C3%B3n-HU's)**
