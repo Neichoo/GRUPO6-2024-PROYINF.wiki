@@ -8,6 +8,7 @@ Las estimaciones fueron realizadas nuevamente con la escala Fibonacci.
 Para poder tener una comparación más exacta con las Story Points anteriores. Además, genera como una especie de “re evaluación” del trabajo realizado. 
 
 **¿Cuales fueron los cambios en las estimaciones y porque?**
+
 Una explicación general para justificar los cambios en las estimaciones es que no teníamos los conocimientos técnicos y especulamos en terreno desconocido para nosotros, pero cuando lo implementamos directamente, no resultó ser una tarea tan compleja como nos parecía antes.
 
 **Análisis completo de la precisión de la estimación de las HU´s**
