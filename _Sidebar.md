@@ -34,3 +34,5 @@
 **[Inspección de Código con Sonarqube](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)**
 
 **[Mejoramiento de HU](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Mejoramiento-de-HU)**
+
+**[Pruebas de Carga con Apache JMeter](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Pruebas-de-Carga-con-Apache-JMeter)**
