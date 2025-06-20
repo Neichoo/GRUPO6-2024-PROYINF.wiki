@@ -9,6 +9,7 @@ Para poder tener una comparación más exacta con las Story Points anteriores. A
 
 **¿Cuales fueron los cambios en las estimaciones y porque?**
 
+Los cambios fueron: HU07, HU10, HU11; quienes pasaron de tener un Score de 5 a uno de 3. En el caso de la HU08, cambio de 21 a 13 y la HU09 de 8 a 3. 
 Una explicación general para justificar los cambios en las estimaciones es que no teníamos los conocimientos técnicos y especulamos en terreno desconocido para nosotros, pero cuando lo implementamos directamente, no resultó ser una tarea tan compleja como nos parecía antes.
 
 **Análisis completo de la precisión de la estimación de las HU´s**
