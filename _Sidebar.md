@@ -31,4 +31,4 @@
 
 **[Iteración HU's](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Iteraci%C3%B3n-HU's)**
 
-**[Inspección de Código con Sonarqube](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)
+**[Inspección de Código con Sonarqube](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)**
