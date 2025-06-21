@@ -18,6 +18,5 @@ Welcome to the GRUPO22-2025-PROYINF wiki!
 - **[Tests](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Test)**
 - **[Evaluación de Arquitectura](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)**
 - **[Iteración HU's](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Iteraci%C3%B3n-HU's)**
-- **[Mejoramiento de HU](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Mejoramiento-de-HU)**
 - **[Pruebas de Carga con Apache JMeter](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Pruebas-de-Carga-con-Apache-JMeter)**
 - **[Re-estimación HU's](https://github.com/Neichoo/GRUPO6-2024-PROYINF/wiki/Re%E2%80%90estimaci%C3%B3n-HU's)**
